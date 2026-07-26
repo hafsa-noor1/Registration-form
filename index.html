@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+           text-align: center;
+            background:linear-gradient(135deg, #ffffff 0%, #8dc9f0 20% ,#dfeaf4 100%);
+        }
+        .logo{
+          position: absolute;
+          width: 100px;
+          height: 100px;
+          border-radius: 50px;
+          margin: 10px  ;
+          left: 50px;
+        }
+         
+        .picture{
+            width: 800px;
+            height: 170px;
+            border: 2px dotted rgb(69, 170, 232);
+            border-radius: 30px;
+            padding: 20px;
+            margin: 0px auto;
+        }
+        .footer{
+             width: 900px;
+            height: 170px;
+            border: 2px dotted rgb(69, 170, 232);
+            border-radius: 30px;
+            padding: 30px;
+            margin: 0px auto;
+        }
+        button{
+            width: 230px;
+            height: 65px;
+            margin: 20px auto;
+            padding: 10px;
+            background-color: #8dc9f0;
+            border-radius: 30px;
+            font-size: 20px;
+            font-weight: bold;
+            border: 3px solid black;
+        }
+        input{
+            border: 2px solid black;
+           
+        }
+        select{
+            border: 2px solid black;
+        }
+        textarea{
+            border: 2px solid black;
+            
+        }
+        label{
+            font-weight: bold;
+        }
+      
+    </style>
+</head>
+<body>
+        <div class="logo">
+         <img src="download.png" width="150px" height="150px">
+        </div>
+      
+         <h2>🎓>Enroll now</h2>
+    <h1 style="color: rgb(6, 108, 152);">Registration Form</h1>
+    <form action="">
+      <h2>📍Location And Course Details</h2>
+      
+      <label for="">Select Country*</label><br>
+      <select name="country" id="" style="width: 400px; height: 50px; border-radius: 40px;" >
+        <option value="Select Country">Select Country</option>
+        <option value="Pakistan"> Pakistan</option>
+        <option value="Russia">Russia </option>
+        <option value="Spain"> Spain</option>
+        <option value="Italy">Italy</option>
+        <option value="India">India</option>
+      </select><br><br>
+      <label for=""> Select Gender*</label><br>
+      <select name="gender" id="" style="width: 400px; height: 50px; border-radius: 40px;" >
+     
+      <option value="Select Gender">Select Gender</option>
+      <option value="male">Male</option>
+      <option value="female">Female</option>
+      </select><br><br>
+    
+      <label for="">Select Courses*</label><br>
+      <select name="courses" id="" style="width: 400px; height: 50px; border-radius: 40px;">
+        <option value="Select Course">Select Course</option>
+        <option value="Web Development">Web Development</option>
+        <option value="Graphic Designing">Graphic Designing</option>
+        <option value="Aritificial Intelligence">Aritificial Intelligence</option>
+      </select><br><br>
+      <label for="">Select Class Preference*</label><br>
+      <select name="" id=""style="width: 400px; height: 50px; border-radius: 40px;" >
+        <option value="Select Class Preference">Select Class Preference</option>
+      <option value="Online">Online</option>
+      <option value="Onsite">Onsite</option>
+      </select><br><br>
+      <label for="">Select City* </label><br>
+      <select name="" id="" style="width: 400px; height: 50px; border-radius: 40px;">
+        <option value="Select City">Select City</option>
+      <option value="Peshawar">Peshawar</option>
+      <option value="Nowshera">Nowshera</option>
+      <option value="Charsadda">Charsadda</option>
+     </select><br><br>
+     <label for="">Select Campus*</label><br>
+     <select name="" id="" style="width: 400px; height: 50px; border-radius: 40px;">
+        <option value="Select Campus">Select Campus</option>
+        <option value="Peshawar">Peshawar</option>
+        <option value="Karachi">Karachi</option>
+        <option value="Islamabad">Islamabad</option>
+     </select><br><br>
+     <h2>👩🏻‍🎓Personal Information</h2>
+     <label  for="">Full Name*</label><br>
+     <input type="text" placeholder="Enter your name" style="width: 400px; height: 50px; border-radius: 40px;"><br><br>
+
+     <label for="">Father Name*</label><br>
+     <input type="text" placeholder="Enter your Father name" style="width: 400px; height: 50px; border-radius: 40px;"><br><br>
+
+     <label for="">Enter Email*</label><br>
+     <input type="email" placeholder="your.email@gamil.com" style="width: 400px; height: 50px; border-radius: 40px;"><br><br>
+
+     <label for=""> Phone Number*</label><br>
+     <input type="number" placeholder="+923xxxxxxxx" style="width: 400px; height: 50px; border-radius: 40px;"><br><br>
+
+     <label for="">Enter Date of Birth*</label><br>
+     <input type="date" placeholder="Enter your date of birth" style="width: 400px; height: 50px; border-radius: 40px;"><br><br>
+
+     <label for="">Father's Phone* </label><br>
+     <input type="number" placeholder="+923xxxxxxxx" style="width: 400px; height: 50px; border-radius: 40px ;"><br><br>
+
+     <label for="">Enter CNIC*</label><br>
+     <input type="number" placeholder="Enter ID number" style="width: 400px; height: 50px; border-radius: 40px ;"><br><br>
+
+     <label for="">Address*</label><br>
+     <textarea name="" id="" style=" width:400px ; height: 100px; border-radius: 30px ;">  Enter your complete address</textarea><br><br>
+
+     <h2>🎯 Education and Technical Details</h2>
+     <label for="">Computer Proficiency*</label><br>
+     <select name="" id="" style="width: 400px; height: 50px; border-radius: 40px; ">
+        <option value="Select your Computer Proficiency">Select your Computer Proficiency</option>
+        <option value="Beginner">Beginner</option>
+        <option value="Intermediate">Intermediate</option>
+        <option value="Advanced">Advanced</option>
+        <option value="Expert">Expert</option>
+     </select><br><br>
+
+     <label for="">Last Qualification*</label><br>
+     <select name="" id="" style="width: 400px; height: 50px; border-radius: 40px;" > 
+        <option value="Last Qualification">Last Qualification</option>
+        <option value="Matriculation">Matriculation</option>
+        <option value="Intermediate">Intermediate</option>
+        <option value="Undergraduate">Undergraduate</option>
+        <option value="Bachelors">Bachelors</option>
+     </select><br><br>
+
+     <label for="">where did you hear about us?*</label><br>
+     <select name="" id="" style="width: 400px; height: 50px; border-radius: 40px;">
+        <option value="where did you hear about us?">where did you hear about us?</option>
+        <option value="Instagram">Instagram</option>
+        <option value="Facebook">Facebook</option>
+        <option value="Whatsapp">Whatsapp</option>
+        <option value="Tiktok">Tiktok</option>
+     </select><br><br>
+
+     <label for="">Do you have a Laptop?*</label><br>
+     <input type="radio" name="laptop" value="yes">Yes
+     <input type="radio" name="laptop" value="no">No
+     <br><br>
+       
+     <h2 >🎬Upload Picture</h2>
+     <div class="picture">
+     <input type="file">
+     <p>Upload image <br>
+        With white or blue background<br>
+        File size must be less than 1MB<br>
+        File type: jpg, jpeg, png<br>
+        Upload your recent passport size picture<br>
+    </p>
+     </div>
+    <h2>🔗Terms and Conditions</h2>
+    <div class="footer">
+    <input type="checkbox">I hereby solemnly declare that all information provided in this application is true and accurate to the best of my knowledge. Furthermore, I agree to abide by all current and future rules, regulations, and policies established by SMIT. <br><br>
+    <input type="checkbox">Upon completion of the course, I agree to successfully complete any project assigned by SMIT as part of the program requirements. <br><br>
+    <input type="checkbox">Female students are required to wear an abaya or hijab while attending classes. <br><br>
+     </div>
+    
+    <button  type="submit">Submit Registration</button>
+    
+    </form>
+   
+     
+</body>
+</html>
